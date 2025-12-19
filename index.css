@@ -1,0 +1,34 @@
+.h4{
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: inherit;
+}
+.btn{
+    color: #0A1F44;
+    background-color: white;
+    height: 40px;
+    width: 85px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+}
+.div{
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    margin-left: 51.5rem;
+    margin-top: -5px;
+}
+.btn2{
+    background-color: #0A1F44;
+    color: white;
+    width: 91px;
+    height: 40px;
+    border: none; 
+    border-radius: 12px;
+    cursor: pointer;
+}
+.div2{
+    display: flex;
+    gap: 20px;
+}
